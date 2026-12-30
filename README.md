@@ -37,7 +37,7 @@ I'm a computer science master's student at USC. I built the LLM pipeline that re
 <a href="https://parshvacancodeit.github.io/work/drift.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/drift-dark.webp"><img src="assets/drift.webp" width="100%" alt="Accuracy lost on casually worded text for seven Qwen2.5 sizes, from 8.1 to 17.2 points"></picture></a>
 <h3><a href="https://parshvacancodeit.github.io/work/drift.html">DRIFT</a></h3>
 <p>Say the same thing the way people text, and every Qwen2.5 model from 0.5B to 72B loses <b>8 to 17 accuracy points</b>. Larger models are not more robust. I owned evaluation: 120K+ prompts on A100 and L40S GPUs.</p>
-<p><sub>PyTorch, Transformers, Slurm</sub></p>
+<p><sub>PyTorch, Transformers, Slurm</sub><br><a href="https://github.com/Parshvacancodeit/drift-llm-robustness">Code, and a script that checks every number</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://parshvacancodeit.github.io/work/lexara.html"><img src="assets/lexara.webp" width="100%" alt="Lexara interview results screen"></a>
